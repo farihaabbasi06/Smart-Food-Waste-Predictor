@@ -1,0 +1,614 @@
+ID,Name,Name_subtitle,fk_category,shelf_pantry_days,shelf_fridge_days,shelf_freezer_days
+1,Butter,,Dairy Products & Eggs,,45.0,225.0
+2,Buttermilk,,Dairy Products & Eggs,,10.5,90.0
+3,Cheese,"hard such as cheddar, swiss, block parmesan",Dairy Products & Eggs,,180.0,180.0
+4,Cheese,parmesan; shredded or grated,Dairy Products & Eggs,,360.0,
+5,Cheese,"shredded; cheddar, mozzarella, etc.",Dairy Products & Eggs,,30.0,105.0
+6,Cheese,processed slices,Dairy Products & Eggs,,24.5,
+7,Cheese,"soft such as brie, bel paese, goat",Dairy Products & Eggs,,10.5,180.0
+8,Coffee creamer,liquid refrigerated,Dairy Products & Eggs,,21.0,
+9,Cottage cheese,,Dairy Products & Eggs,,14.0,
+10,Cream cheese,,Dairy Products & Eggs,,14.0,
+11,Cream,"whipping, ultrapasteurized",Dairy Products & Eggs,,30.0,
+12,Cream,"whipped, sweetened",Dairy Products & Eggs,,1.0,45.0
+13,Cream,half and half,Dairy Products & Eggs,,3.5,120.0
+14,Cream,heavy,Dairy Products & Eggs,,10.0,105.0
+15,Cream,light,Dairy Products & Eggs,,7.0,105.0
+16,Dips,sour cream based,Dairy Products & Eggs,,14.0,
+17,Egg substitutes,liquid,Dairy Products & Eggs,,7.0,
+20,Eggnog,commercial,Dairy Products & Eggs,,4.0,180.0
+21,Eggs,in shell,Dairy Products & Eggs,,28.0,
+22,Eggs,"raw whites, yolks",Dairy Products & Eggs,,3.0,360.0
+23,Eggs,hard boiled cooked,Dairy Products & Eggs,,7.0,
+24,Egg dishes,,Dairy Products & Eggs,,3.5,75.0
+25,Kefir,fermented milk,Dairy Products & Eggs,,7.0,
+26,Margarine,,Dairy Products & Eggs,,180.0,360.0
+27,Milk,plain or flavored,Dairy Products & Eggs,,,90.0
+30,Whipped cream,aerosol can,Dairy Products & Eggs,,24.5,
+31,Whipped topping,aerosol can,Dairy Products & Eggs,,90.0,
+32,Whipped topping,tub,Dairy Products & Eggs,,14.0,420.0
+33,Yogurt,,Dairy Products & Eggs,,10.5,45.0
+34,Beef,"rib roast, bone-in",Meat,,4.0,240.0
+35,Beef,"rib roast; boneless, rolled",Meat,,4.0,240.0
+36,Beef,round or rump roast,Meat,,4.0,240.0
+37,Beef,"tenderloin, whole",Meat,,4.0,240.0
+38,Beef,"tenderloin, half",Meat,,4.0,240.0
+39,Beef,"chuck roast, brisket",Meat,,4.0,240.0
+40,Beef,steaks,Meat,,4.0,240.0
+41,Beef,"stew, cubes",Meat,,4.0,240.0
+42,Beef,short ribs,Meat,,4.0,240.0
+43,Beef,ground,Meat,,1.5,105.0
+44,Lamb,"leg, bone-in - small",Meat,,4.0,240.0
+45,Lamb,"leg, bone-in - large",Meat,,4.0,240.0
+46,Lamb,"leg; boneless, rolled",Meat,,4.0,240.0
+47,Lamb,crown roast,Meat,,4.0,240.0
+48,Lamb,shoulder roast or shank leg half,Meat,,4.0,240.0
+49,Lamb,cubes for kabobs,Meat,,4.0,240.0
+50,Lamb,ground,Meat,,1.5,105.0
+51,Lamb,"chops, ribs, or loin",Meat,,4.0,240.0
+52,Lamb,leg steaks,Meat,,4.0,240.0
+53,Lamb,"stew meat, pieces",Meat,,4.0,240.0
+54,Lamb,shanks,Meat,,4.0,240.0
+55,Lamb,"breast, rolled",Meat,,4.0,240.0
+56,Veal,"shoulder roast, boneless",Meat,,4.0,240.0
+57,Veal,"leg rump or round roast, boneless",Meat,,4.0,240.0
+58,Veal,"loin roast, bone-in",Meat,,4.0,240.0
+59,Veal,ground,Meat,,1.5,105.0
+60,Pork,"loin roast, bone-in",Meat,,4.0,240.0
+61,Pork,"loin roast, boneless",Meat,,4.0,240.0
+63,Pork,"loin chops, bone-in",Meat,,4.0,240.0
+64,Pork,"loin chops, boneless",Meat,,4.0,240.0
+65,Pork,crown roast - small,Meat,,4.0,240.0
+66,Pork,crown roast - large,Meat,,4.0,240.0
+67,Pork,tenderloin,Meat,,4.0,240.0
+69,Pork,tenderloin medallions or loin cubes,Meat,,4.0,240.0
+70,Goat,"tender whole cuts (legs, ribs, shoulder, loin)",Meat,,4.0,240.0
+71,Goat,"less tender whole cuts (stew meat, riblets, shanks)",Meat,,4.0,240.0
+72,Pork,ribs,Meat,,4.0,240.0
+73,Pork,ground,Meat,,1.5,105.0
+74,Pork,shoulder,Meat,,4.0,240.0
+75,Pork,"loin, cubes",Meat,,4.0,240.0
+76,Venison,"round, rump, loin, or rib roast",Meat,,4.0,240.0
+77,Variety meats,"liver, tongue, chitterlings, etc.",Meat,,1.5,105.0
+78,Goat,ground,Meat,,1.5,105.0
+79,Bacon,,Meat,,7.0,30.0
+81,Corned beef,in pouch with pickling juices,Meat,,6.0,30.0
+82,Ham,canned (“keep refrigerated” label),Meat,,225.0,
+83,Ham,"fully cooked, bone-in, whole",Meat,,7.0,45.0
+84,Ham,"fully cooked, bone-in, half",Meat,,7.0,45.0
+85,Ham,"fully cooked, slices, half, or spiral cut",Meat,,3.5,45.0
+86,Ham,"fully cooked, arm picnic shoulder, boneless",Meat,,7.0,45.0
+87,Ham,"fully cooked, canned, boneless (refrigerated)",Meat,,225.0,45.0
+88,Ham,"fully cooked, vacuum packed, boneless",Meat,,14.0,45.0
+89,Ham,"fresh, cook-before-eating, bone-in, whole",Meat,,7.0,45.0
+90,Ham,"fresh, cook-before-eating, bone-in, half",Meat,,7.0,45.0
+91,Ham,"fresh, cook-before-eating, shank or butt portion, bone-in",Meat,,7.0,45.0
+92,Ham,"fresh, cook-before-eating, arm picnic shoulder, boneless",Meat,,7.0,45.0
+93,Ham,"fresh, cook-before-eating, shoulder roll (butt), boneless",Meat,,7.0,45.0
+94,Ham,"fresh, uncooked, whole leg, bone-in",Meat,,7.0,45.0
+95,Ham,"fresh, uncooked, whole leg, boneless",Meat,,7.0,45.0
+96,Ham,"fresh, uncooked, half leg, bone-in",Meat,,7.0,45.0
+97,Ham,country ham (whole or half),Meat,,7.0,45.0
+98,Hot dogs,,Meat,,14.0,45.0
+102,Sausage,raw bulk type or patties,Meat,,1.5,45.0
+103,Sausage,"fully cooked smoked links, kielbasa",Meat,,7.0,45.0
+104,Sausage,"hard, dry (pepperoni), sliced",Meat,,17.5,45.0
+105,"Stuffed, raw pork chops",,Meat,,1.5,270.0
+106,Raw kabobs with vegetables,,Meat,,1.5,105.0
+107,Bacon,fully cooked,Meat,180.0,,
+108,Ham,shelf-stable cans,Meat,225.0,,
+109,Jerky,commercially dried,Meat,360.0,,
+110,Jerky,homemade,Meat,45.0,45.0,
+111,Meat products,canned,Meat,1825.0,,
+113,Chicken,whole,Poultry,,1.5,360.0
+114,Turkey,whole,Poultry,,1.5,360.0
+115,Ground turkey or chicken,,Poultry,,1.5,105.0
+116,Chicken parts,"breast halves, bone-in",Poultry,,1.5,270.0
+117,Chicken parts,"breast halves, boneless",Poultry,,1.5,270.0
+118,Chicken parts,legs or thighs,Poultry,,1.5,270.0
+119,Turkey parts,"breast halves, bone-in",Poultry,,1.5,270.0
+120,Turkey parts,"breast halves, boneless",Poultry,,1.5,270.0
+121,Turkey parts,legs or thighs,Poultry,,1.5,270.0
+123,Duckling,"domestic or wild, whole",Poultry,,1.5,180.0
+125,Goose,"domestic or wild, whole",Poultry,,1.5,180.0
+126,Pheasant,"young, whole",Poultry,,1.5,180.0
+127,Quail,whole,Poultry,,1.5,180.0
+128,Capon,whole,Poultry,,1.5,360.0
+129,Cornish Hens,whole,Poultry,,1.5,360.0
+130,Giblets,,Poultry,,1.5,105.0
+131,"Stuffed, raw chicken breasts",,Poultry,,1.5,270.0
+132,Raw kabobs with vegetables,,Poultry,,1.5,105.0
+133,Turducken,,Poultry,,,270.0
+134,"Chicken nuggets, patties",,Poultry,,,60.0
+135,Cooked poultry dishes,,Poultry,,3.5,150.0
+136,Fried chicken,,Poultry,,3.5,120.0
+140,Poultry pieces,covered with gravy or broth,Deli & Prepared Foods,,3.5,45.0
+141,Rotisserie chicken,,Poultry,,3.5,120.0
+142,Canned chicken,,Poultry,1825.0,,
+144,Lean fish,"cod, flounder, haddock, halibut, sole, etc.",Seafood,,1.5,210.0
+145,Lean fish,"pollock, ocean perch, rockfish, sea trout.",Seafood,,1.5,180.0
+146,Fatty fish,"bluefish, catfish, mackerel, mullet, salmon, tuna, etc.",Seafood,,1.5,75.0
+147,Caviar,"fresh, in jar",Seafood,,17.5,
+148,Cooked fish,all,Seafood,,3.5,45.0
+149,Surimi seafood,,Seafood,,,270.0
+150,Scallops,,Seafood,,2.0,360.0
+151,"Shrimp, crayfish",,Seafood,,2.0,360.0
+152,Squid,,Seafood,,2.0,360.0
+153,"Shucked clams, mussels, and oysters",,Seafood,,6.5,105.0
+154,Crab meat,fresh,Seafood,,2.0,90.0
+155,Crab meat,pasteurized,Seafood,,330.0,210.0
+156,Crab legs,"king, dungeness, snow",Seafood,,3.0,315.0
+157,"Live clams, mussels, crab, and oysters",,Seafood,,1.5,75.0
+158,Fresh whole lobster,live,Seafood,,1.0,
+159,Fresh lobster tails,cooked,Seafood,,2.5,21.0
+160,"Fresh clams, mussels, oysters",,Seafood,,7.5,
+161,Fresh whole lobster,frozen,Seafood,,1.5,21.0
+162,Cooked shellfish,all,Seafood,,3.5,60.0
+163,Herring,"glass packed, in wine sauce",Seafood,,150.0,
+164,Fish,"hot smoked, air pack",Seafood,,29.5,315.0
+165,Fish,"hot smoked, vacuum pack",Seafood,,29.5,270.0
+166,Fish,"cold smoked, air pack",Seafood,,22.0,315.0
+167,Fish,"cold smoked, vacuum pack",Seafood,,25.5,315.0
+168,Tofu,,Vegetarian Proteins,,7.0,150.0
+169,Miso,,Vegetarian Proteins,,365.0,
+170,Soy flour,full-fat,Vegetarian Proteins,60.0,180.0,
+171,Textured soy protein,(TSP),Vegetarian Proteins,730.0,,
+172,Re-hydrated textured soy protein,(TSP),Vegetarian Proteins,105.0,3.5,
+173,Leftovers,"with meat, fish, poultry, or egg",Deli & Prepared Foods,,3.5,75.0
+174,Leftovers,"without meat, fish, poultry, or egg (such as cooked vegitables, rice, or potatoes)",Deli & Prepared Foods,,3.5,45.0
+175,Leftovers,pizza,Deli & Prepared Foods,,3.5,45.0
+176,Commercial brand vacuum-packed dinners,with USDA seal,Deli & Prepared Foods,,14.0,
+177,Cooked pasta,,Deli & Prepared Foods,,4.0,45.0
+178,Cooked rice,,Deli & Prepared Foods,,5.0,180.0
+180,Guacamole,,Deli & Prepared Foods,,3.5,105.0
+181,Hummus,"commercial (pasteurized, with preservatives)",Deli & Prepared Foods,,90.0,
+183,Hummus,"traditional (no preservatives, not pasteurized)",Deli & Prepared Foods,,7.0,
+184,Luncheon meat or poultry,store-sliced,Deli & Prepared Foods,,4.0,45.0
+185,Main dishes or meals,hot or refrigerated,Deli & Prepared Foods,,3.5,75.0
+186,Meats,covered with gravy or broth,Deli & Prepared Foods,,3.5,180.0
+187,Olives,from olive bar,Deli & Prepared Foods,,14.0,
+188,Pate,,Deli & Prepared Foods,,1.5,45.0
+192,Luncheon meat or poultry,pre-packaged,Deli & Prepared Foods,,14.0,45.0
+193,"Soup, stews",,Deli & Prepared Foods,,3.5,75.0
+194,Casseroles,,Deli & Prepared Foods,,3.5,
+195,Commercial bread products,"including pan breads, flat breads, rolls, and buns",Baked Goods,16.0,,120.0
+196,Tortillas,flour,"Grains, Beans & Pasta",90.0,,180.0
+197,Commercial cakes and muffins,,Baked Goods,5.0,,180.0
+198,Cheesecake,,Baked Goods,,,135.0
+199,Cookies,soft,Baked Goods,75.0,,300.0
+200,Cookies,crispy,Baked Goods,150.0,,300.0
+201,Dairy filled eclairs,,Baked Goods,,,90.0
+202,Doughnuts,,Baked Goods,1.5,,
+203,Fruit cake,,Baked Goods,180.0,,360.0
+204,"Pastries, danish",,Baked Goods,7.5,,
+207,Fruit pies,"apple, peach, blueberry, apricot, cherry, blackberry",Baked Goods,1.5,,240.0
+208,Pies,mincemeat,Baked Goods,0.08333333333333333,,240.0
+209,Pies,pecan,Baked Goods,0.08333333333333333,,45.0
+210,Pies,pumpkin,Baked Goods,0.08333333333333333,,45.0
+211,Quiche,,Baked Goods,0.08333333333333333,,75.0
+212,Baking powder,,Baked Goods,360.0,,
+213,Baking soda,,Baked Goods,912.5,,
+214,Biscuit or pancake mix,,Baked Goods,270.0,,
+215,"Cake, brownie, bread mixes",,Baked Goods,450.0,,
+216,Chocolate,"unsweetened and semi-sweet, solid",Baked Goods,547.5,,
+218,Cornmeal,"regular, degerminated",Baked Goods,270.0,,
+219,Cornmeal,stone ground or blue,Baked Goods,30.0,,
+220,Cornstarch,,Baked Goods,630.0,,
+222,Flour,white,Baked Goods,270.0,,
+223,Flour,whole wheat,Baked Goods,135.0,,
+224,Frosting or icing,,Baked Goods,330.0,,
+225,Gelatin,flavored,Baked Goods,330.0,,
+226,Gelatin,unflavored,Baked Goods,1095.0,,
+227,Oils,olive or vegetable,Baked Goods,270.0,,
+228,Nut oils,,Baked Goods,270.0,,
+229,Vegetable oil sprays,,Baked Goods,730.0,,
+230,Shortening,solid,Baked Goods,547.5,,
+231,Tamarind paste,,Baked Goods,270.0,,
+232,Chili powder,,Baked Goods,730.0,,
+233,Seasoning blends,,Baked Goods,547.5,,
+234,Flavored or herb mixes,,Baked Goods,180.0,,
+235,Garlic,"chopped, commercial jars",Baked Goods,300.0,,
+236,Herbs,dried,Baked Goods,547.5,,
+237,Spice/spices,whole,Baked Goods,1277.5,,
+238,Spice/spices,ground,Baked Goods,912.5,,
+242,Sugar substitutes,,Baked Goods,730.0,,
+243,Tapiocas,,Baked Goods,360.0,,
+246,Ready-to-bake pie crust,,Baked Goods,,,60.0
+247,Cookie dough,,Baked Goods,,,60.0
+248,Apples,,Produce,21.0,35.0,240.0
+249,Apricots,,Produce,,3.5,
+250,Avocados,,Produce,,3.5,
+251,Bananas,,Produce,,3.0,75.0
+252,Berries,"cherries, goose berries, lychee",Produce,,7.0,360.0
+253,Berries,"blackberries, boysenberries, currant",Produce,,4.5,360.0
+254,Blueberries,,Produce,,10.5,300.0
+255,Cherimoya,,Produce,,4.0,330.0
+256,Citrus fruit,"lemon, lime, orange, grapefruit, tangerines, clementines",Produce,10.0,15.5,
+257,Coconut,shredded,Produce,365.0,,365.0
+258,Coconuts,fresh,Produce,7.0,17.5,
+259,Cranberries,,Produce,,60.0,360.0
+260,Dates,,Produce,60.0,360.0,547.5
+261,Grapes,,Produce,1.0,7.0,30.0
+262,Guava,,Produce,,3.0,
+263,Kiwi fruit,,Produce,,4.5,
+264,Melons,,Produce,,14.0,30.0
+265,"Papaya, mango, feijoa, passionfruit, casaha melon",,Produce,4.0,7.0,210.0
+266,"Peaches, nectarines, plums, pears, sapote",,Produce,,4.0,60.0
+267,Pineapple,,Produce,,6.0,330.0
+268,Plantains,,Produce,,4.0,330.0
+269,Pomegranate,,Produce,3.5,60.0,330.0
+270,"Artichokes, whole",,Produce,1.5,10.5,
+271,Asparagus,,Produce,,3.5,150.0
+272,Bamboo shoots,,Produce,,14.0,
+273,Beans and peas,"green, fava, lima, soybean, wax, snow, sugar snap",Produce,,4.0,240.0
+274,Beets,,Produce,1.0,10.5,210.0
+275,Bok choy,,Produce,,2.5,330.0
+276,Broccoli and broccoli raab (rapini),,Produce,,4.0,330.0
+277,Brussels sprouts,,Produce,,4.0,330.0
+278,Cabbage,,Produce,,10.5,330.0
+279,"Carrots, parsnips",,Produce,,17.5,330.0
+280,Cauliflower,,Produce,,4.0,330.0
+281,Celery,,Produce,,10.5,330.0
+282,Corn on the cob,,Produce,,1.5,240.0
+283,Cucumbers,,Produce,,5.0,
+284,Eggplant,,Produce,1.0,5.5,210.0
+285,Garlic,,Produce,30.0,8.5,30.0
+286,Ginger root,,Produce,3.5,17.5,180.0
+287,Greens,,Produce,,2.5,330.0
+288,Herbs,,Produce,,8.5,45.0
+289,Leeks,,Produce,,10.5,330.0
+290,Lettuce,"iceberg, romaine",Produce,,10.5,
+291,Lettuce,"leaf, spinach",Produce,,5.0,
+292,Mushrooms,,Produce,,5.0,330.0
+293,Okra,,Produce,1.0,2.5,330.0
+294,Onions,"yellow, white, red, etc.",Produce,30.0,60.0,330.0
+295,Onions,spring or green,Produce,30.0,7.0,330.0
+296,Peppers,,Produce,,9.0,210.0
+297,Potatoes,,Produce,45.0,10.5,330.0
+298,Pumpkins,,Produce,75.0,120.0,
+299,Radishes,,Produce,,12.0,
+300,Rhubarb,,Produce,,5.0,
+301,Rutabagas,,Produce,7.0,17.5,270.0
+302,Squash,summer and zucchini,Produce,3.0,4.5,330.0
+303,Squash,winter,Produce,28.0,60.0,330.0
+304,Tamarind,,Produce,14.0,180.0,365.0
+305,Taro,,Produce,7.0,2.5,
+306,Tomatoes,,Produce,,,60.0
+307,Turnips,,Produce,,14.0,270.0
+308,Yuca/cassava,,Produce,7.0,3.0,45.0
+309,Dough,commercial (bread or cookie),Food Purchased Frozen,,3.5,360.0
+310,Egg substitutes,,Food Purchased Frozen,,3.5,360.0
+311,Fish,breaded,Food Purchased Frozen,,,540.0
+312,Fish,raw but headed and gutted,Food Purchased Frozen,,3.5,180.0
+313,Frozen potato products,"fries, hashbrowns, tater tots",Food Purchased Frozen,,,360.0
+314,Frozen pretzels,,Food Purchased Frozen,,3.5,270.0
+315,Fruits,"such as berries, melons",Food Purchased Frozen,,,420.0
+317,Ice cream,,Food Purchased Frozen,,,180.0
+318,Ice pops,,Food Purchased Frozen,,,270.0
+319,Juice concentrates,,Food Purchased Frozen,,,730.0
+320,Lobster tails,,Food Purchased Frozen,,3.5,240.0
+321,"Pancakes, waffles",,Food Purchased Frozen,,,90.0
+322,Sausages,uncooked,Food Purchased Frozen,,3.5,45.0
+323,Sausages,precooked,Food Purchased Frozen,,3.5,45.0
+324,"Sherbet, sorbet",,Food Purchased Frozen,,,270.0
+325,"Shrimp, shellfish",,Food Purchased Frozen,,3.5,450.0
+326,Soy crumbles and hot dogs,,Food Purchased Frozen,,3.5,45.0
+327,Soy meat substitutes,,Food Purchased Frozen,,3.5,450.0
+328,Tempeh,,Food Purchased Frozen,,3.5,180.0
+330,Frozen entrees,prepared meals,Food Purchased Frozen,,,360.0
+331,Vegetables,,Food Purchased Frozen,,3.5,420.0
+332,Fresh pasta,,"Grains, Beans & Pasta",,1.5,60.0
+333,Beans,dried,"Grains, Beans & Pasta",547.5,,
+334,Lentils,dried,"Grains, Beans & Pasta",365.0,,
+335,Pasta,"dry, without eggs","Grains, Beans & Pasta",730.0,,
+336,Dry egg noodles,,"Grains, Beans & Pasta",730.0,,
+337,Peas,dried split,"Grains, Beans & Pasta",365.0,,
+338,Rice,white or wild,"Grains, Beans & Pasta",730.0,,
+339,Rice,brown,"Grains, Beans & Pasta",365.0,,
+340,Barbecue sauce,bottled,"Condiments, Sauces & Canned Goods",365.0,,
+341,Chutney,,"Condiments, Sauces & Canned Goods",365.0,,
+342,"Cream sauces, milk solids",,"Condiments, Sauces & Canned Goods",270.0,,
+343,Dry gravy mixes,,"Condiments, Sauces & Canned Goods",730.0,1.5,
+344,Gravy,jars and cans,"Condiments, Sauces & Canned Goods",1277.5,,
+345,Honey,,"Condiments, Sauces & Canned Goods",730.0,,
+346,Horseradish,in jar,"Condiments, Sauces & Canned Goods",,360.0,
+347,"Jams, jellies, and preserves",,"Condiments, Sauces & Canned Goods",360.0,,
+348,"Ketchup, cocktail, or chili sauce",,"Condiments, Sauces & Canned Goods",365.0,,
+349,Marinades,,"Condiments, Sauces & Canned Goods",365.0,,
+350,Mayonnaise,commercial,"Condiments, Sauces & Canned Goods",135.0,,
+351,Mustard,,"Condiments, Sauces & Canned Goods",547.5,,
+352,Olives,black and green,"Condiments, Sauces & Canned Goods",450.0,,
+353,Pickles,,"Condiments, Sauces & Canned Goods",365.0,,
+354,Pesto,jarred,"Condiments, Sauces & Canned Goods",,180.0,30.0
+356,Salad dressings,"commercial, bottled","Condiments, Sauces & Canned Goods",330.0,,
+357,Salsa,picante and taco sauces,"Condiments, Sauces & Canned Goods",365.0,,
+358,Sauce mixes,"nondairy (spaghetti, taco, etc.)","Condiments, Sauces & Canned Goods",730.0,,
+359,Spaghetti sauce,in jars,"Condiments, Sauces & Canned Goods",540.0,,
+360,Soy sauce or teriyaki sauce,,"Condiments, Sauces & Canned Goods",1095.0,,
+361,Vinegar,,"Condiments, Sauces & Canned Goods",730.0,,
+362,Worcestershire sauce,,"Condiments, Sauces & Canned Goods",365.0,,
+370,Applesauce,commercial,Shelf Stable Foods,450.0,,
+371,Bacon bits,imitation,Shelf Stable Foods,365.0,,
+372,Canned goods,"low acid (such as meat, poultry, fish, gravy, stew, soups, beans, carrots, corn, pasta, peas, potatoes, spinach)",Shelf Stable Foods,1277.5,,
+373,Canned goods,"high acid (such as juices, fruit, pickles, sauerkraut, tomato soup, and foods in vinegar-based sauce)",Shelf Stable Foods,450.0,,
+374,Cereal,ready-to-eat,Shelf Stable Foods,270.0,,
+375,Cereal,"cook before eating (oatmeal, etc.)",Shelf Stable Foods,360.0,,
+376,Chocolate syrup,,Shelf Stable Foods,730.0,,
+377,Crackers,,Shelf Stable Foods,240.0,,105.0
+378,Graham cracker/animal cracker,,Shelf Stable Foods,225.0,,
+379,"Fruits, dried","raisins, apricots, mangoes, cranberries, etc.",Shelf Stable Foods,180.0,,
+380,Gummy (fruit) snacks,,Shelf Stable Foods,225.0,,
+381,Marshmallows,,Shelf Stable Foods,365.0,,
+382,Marshmallow crème,,Shelf Stable Foods,105.0,,
+383,Milk,canned evaporated or condensed,Shelf Stable Foods,360.0,,
+384,Molasses,,Shelf Stable Foods,547.5,,
+385,Mushrooms,dried,Shelf Stable Foods,547.5,,
+386,Nuts,jars or cans,Shelf Stable Foods,365.0,,270.0
+387,Peanut butter,commercial,Shelf Stable Foods,450.0,,
+389,Popcorn,dry kernels in jar,Shelf Stable Foods,730.0,,
+390,Popcorn,commercially popped in bags,Shelf Stable Foods,75.0,,
+391,Popcorn,microwave packets,Shelf Stable Foods,270.0,,
+392,Potato chips,,Shelf Stable Foods,60.0,,
+393,Potatoes,instant,Shelf Stable Foods,375.0,,
+394,Pretzels,,Shelf Stable Foods,195.0,,
+395,Pudding mixes,,Shelf Stable Foods,365.0,,
+396,Soup mixes,dry bouillon,Shelf Stable Foods,365.0,,
+397,Sun dried tomatoes,jar,Shelf Stable Foods,365.0,,
+398,Syrup,,Shelf Stable Foods,365.0,,
+399,Toaster pastries,,Shelf Stable Foods,270.0,,
+400,Coffee,whole beans,Beverages,120.0,,
+401,Coffee,"home ground, non-vacuum",Beverages,120.0,,547.5
+402,Coffee,instant,Beverages,365.0,,
+403,Diet powder mixes and drink mixes,,Beverages,630.0,,
+404,"Fruit Juice in cartons, fruit drinks, punch",,Beverages,21.0,,
+406,Nectar,"papaya, mango, guava, or guavabana",Beverages,450.0,,
+410,Tea,bags,Beverages,810.0,,
+411,Tea,instant,Beverages,912.5,,
+412,Tea,loose,Beverages,730.0,,
+414,Kumquats,,Produce,,21.0,
+415,Bagged greens,"leaf, spinach, lettuce, etc.",Produce,,4.0,
+416,Tahini,,"Condiments, Sauces & Canned Goods",365.0,,
+190,Egg salad,,Deli & Prepared Foods,,3.5,
+191,Potato salad,,Deli & Prepared Foods,,4.0,
+417,Seafood salads,"(tuna salad, shrimp salad, salmon salad, mixed seafood salad, etc.)",Deli & Prepared Foods,,3.5,
+418,Chicken salad,,Deli & Prepared Foods,,3.5,
+419,Ham salad,,Deli & Prepared Foods,,3.5,
+420,Pasta salad,,Deli & Prepared Foods,,4.0,
+422,Yams/sweet potatoes,,Produce,17.5,,
+423,Kale,,Produce,,4.0,300.0
+425,Quinoa,uncooked,"Grains, Beans & Pasta",912.5,,
+426,Quinoa,cooked,"Grains, Beans & Pasta",,6.5,270.0
+430,Coffee creamer,powdered,Dairy Products & Eggs,730.0,,
+431,Turkey bacon,,Poultry,,14.0,90.0
+432,Fruit cocktail,canned ,Shelf Stable Foods,540.0,,
+433,Black bean sauce,,"Condiments, Sauces & Canned Goods",630.0,,
+434,Oyster sauce,,"Condiments, Sauces & Canned Goods",630.0,,
+435,Hoisin sauce,,"Condiments, Sauces & Canned Goods",630.0,,
+437,Almonds ,shell,Shelf Stable Foods,180.0,480.0,600.0
+438,Almonds ,no shell,Shelf Stable Foods,120.0,240.0,300.0
+439,Cashews,no shell,Shelf Stable Foods,21.0,180.0,360.0
+440,Macadamias,no shell,Shelf Stable Foods,21.0,360.0,720.0
+441,Peanuts,shell,Shelf Stable Foods,120.0,360.0,720.0
+442,Peanuts,no shell,Shelf Stable Foods,28.0,360.0,720.0
+443,Pecans,shell,Shelf Stable Foods,21.0,360.0,720.0
+444,Pecans,no shell,Shelf Stable Foods,21.0,270.0,720.0
+445,Pistachios,shell or no shell,Shelf Stable Foods,21.0,360.0,720.0
+446,Walnuts,shell or no shell,Shelf Stable Foods,21.0,315.0,720.0
+447,Lime juice,,Beverages,450.0,,
+448,Lemon juice,,Beverages,450.0,,
+449,Bagel,fresh baked,Baked Goods,1.5,,90.0
+450,Bagel ,commercially frozen,Baked Goods,,,90.0
+451,Muffin,"homemade - including bran, blueberry, banana, corn, chocolate chip",Baked Goods,5.0,,75.0
+452,Muffin,commercially packaged,Baked Goods,5.0,,90.0
+453,Muffin,"mix, dry, commercially packaged",Baked Goods,270.0,,
+454,Coconut oil,,Shelf Stable Foods,1095.0,,
+455,Orange juice,commercially packaged carton,Beverages,,,300.0
+456,Orange juice,commercially frozen concentrate,Beverages,,,360.0
+457,Orange juice,freshly squeezed,Beverages,,2.5,17.5
+458,Roasted red peppers,jar,Shelf Stable Foods,,150.0,
+459,Whole wheat flour,,Baked Goods,360.0,730.0,730.0
+460,Whole wheat bread,homemade,"Grains, Beans & Pasta",4.0,,90.0
+461,Whole wheat bread,commercially baked & pre-sliced,"Grains, Beans & Pasta",4.0,,90.0
+462,Red wine,,Beverages,1460.0,,
+463,White wine,,Beverages,547.5,,
+464,Dry stuffing mix,commercially packaged,Shelf Stable Foods,315.0,,
+465,Powdered milk,,Dairy Products & Eggs,1460.0,,
+466,Almond butter,,Shelf Stable Foods,365.0,,
+467,Cashew butter,,Shelf Stable Foods,90.0,,
+469,Black pepper,"ground, dried, commercially bottled or purchased in bulk",Shelf Stable Foods,730.0,,
+470,Black pepper,"cracked, dried, commercially bottled or purchased in bulk",Shelf Stable Foods,912.5,,
+471,Cajun seasoning blend ,"ground, dried, commercially bottled or purchased in bulk",Shelf Stable Foods,547.5,,
+472,Cinnamon,"ground, dried, commercially bottled or purchased in bulk",Shelf Stable Foods,1277.5,,
+473,Cumin,"ground, dried, commercially bottled or purchased in bulk, opened or unopened",Shelf Stable Foods,1277.5,,
+474,Garlic powder,"dried, commercially bottled or purchased in bulk",Shelf Stable Foods,1277.5,,
+475,Onion powder ,"dried, commercially bottled or purchased in bulk",Shelf Stable Foods,1277.5,,
+476,Nutmeg,"ground, dried, commercially bottled or purchased in bulk",Shelf Stable Foods,1277.5,,
+477,Nacho cheese ,store bought,Dairy Products & Eggs,730.0,,90.0
+478,Star fruit,,Produce,7.0,10.5,330.0
+479,Prickly pear ,,Produce,3.5,10.5,330.0
+480,Pitaya/dragon fruit,,Produce,3.5,17.5,330.0
+481,Strawberries,,Produce,,2.5,300.0
+482,Raspberries,,Produce,,2.5,300.0
+483,Cherries,,Produce,,2.5,300.0
+484,Broth,homemade,"Condiments, Sauces & Canned Goods",,3.5,75.0
+485,Beef broth/stock/consommé ,commercially produced,"Condiments, Sauces & Canned Goods",,7.0,75.0
+486,Chicken broth/stock/consommé ,commercially produced,"Condiments, Sauces & Canned Goods",,7.0,75.0
+487,Vegetable stock/broth ,commercially produced,"Condiments, Sauces & Canned Goods",,7.0,75.0
+488,Peanut butter,"commercially produced, containing hydrogenated fat or other stabilizers",Shelf Stable Foods,225.0,360.0,
+489,Peanut butter,natural,Shelf Stable Foods,,360.0,
+490,Ricotta,,Dairy Products & Eggs,,14.0,
+491,Baby carrots,,Produce,4.0,28.0,90.0
+492,Jicama,fresh,Produce,120.0,17.5,
+493,Kimchi,,Produce,,270.0,
+494,Kohlrabi,,Produce,,7.0,300.0
+495,Watermelon,,Produce,1.5,3.5,360.0
+496,Cantaloupe,,Produce,3.0,10.0,360.0
+497,Honeydew,,Produce,4.5,3.5,360.0
+498,Peanuts ,"boiled, shelled","Grains, Beans & Pasta",1095.0,,
+499,Refried beans,,"Grains, Beans & Pasta",1095.0,,
+500,Relish,,"Condiments, Sauces & Canned Goods",900.0,270.0,
+501,Tomato paste,,Shelf Stable Foods,810.0,,75.0
+502,Tapenade,,Shelf Stable Foods,270.0,270.0,
+503,Flaxseed,whole seed,Shelf Stable Foods,730.0,,
+504,Flaxseed,ground,Shelf Stable Foods,,360.0,360.0
+505,Lemongrass,,Produce,,8.0,180.0
+506,Cilantro,,Produce,10.5,17.5,
+507,Mint,,Produce,10.5,17.5,
+508,Basil,dried,Produce,360.0,,
+509,Basil,fresh,Produce,5.0,10.0,
+510,Oregano,,Produce,10.5,17.5,
+511,Rosemary,,Produce,10.5,17.5,
+512,Chives,,Produce,10.5,17.5,
+513,Thyme,,Produce,10.5,17.5,
+514,Turkey ,"pre-packaged, luncheon/deli meat",Deli & Prepared Foods,,14.0,45.0
+515,Ham,"pre-packaged, luncheon/deli meat",Deli & Prepared Foods,,14.0,45.0
+516,Salami ,"pre-packaged, luncheon/deli meat",Deli & Prepared Foods,,14.0,45.0
+517,Chicken,"pre-packaged, luncheon/deli meat",Deli & Prepared Foods,,14.0,45.0
+518,Canadian bacon,whole,Deli & Prepared Foods,,14.0,60.0
+519,Canadian bacon,sliced,Deli & Prepared Foods,,80.0,360.0
+520,Canola oil,,Shelf Stable Foods,365.0,,
+521,Almond oil,,Shelf Stable Foods,365.0,730.0,
+522,Sunflower oil,,Shelf Stable Foods,365.0,,
+523,Grapeseed oil,,Shelf Stable Foods,365.0,,
+524,Duck fat,,"Condiments, Sauces & Canned Goods",,30.0,
+525,Bacon grease,,"Condiments, Sauces & Canned Goods",,180.0,360.0
+526,Frying oil,re-used,"Condiments, Sauces & Canned Goods",,30.0,225.0
+527,Almond extract,,Baked Goods,730.0,,
+528,Cinnamon extract,,Baked Goods,730.0,,
+529,Lemon extract,,Baked Goods,730.0,,
+530,Pure vanilla extract,,Baked Goods,730.0,,
+531,Butter flavor,,Baked Goods,730.0,,
+532,Coconut flavor,,Baked Goods,730.0,,
+533,"""Genuine"" Maple syrup","unopened, glass",Shelf Stable Foods,1460.0,,
+534,"""Genuine"" Maple syrup","unopened, plastic",Shelf Stable Foods,730.0,630.0,
+536,Lemon juice,fresh squeezed,Beverages,,6.0,360.0
+537,Apple juice,fresh squeezed,Beverages,,6.0,360.0
+538,Carrot juice,fresh squeezed,Beverages,,6.0,360.0
+540,Cream liquors,unopened,Beverages,210.0,,
+541,Coffee,"commercial ground, non-vacuum",Beverages,730.0,,270.0
+542,Macaroons,french,Baked Goods,1.5,,90.0
+544,String Cheese,,Dairy Products & Eggs,,150.0,
+545,Vegan Cheddar Cheese,,Dairy Products & Eggs,,120.0,
+546,Quark,fresh cheese,Dairy Products & Eggs,,8.5,
+547,Zucchini,"fresh, whole",Produce,,7.0,300.0
+548,Hot peppers,,Produce,,7.0,270.0
+549,Bean sprouts,,Produce,,7.5,
+550,Swiss chard,,Produce,,10.5,
+551,Puff pastry,,Baked Goods,,,360.0
+553,Tortillas,corn,"Grains, Beans & Pasta",35.0,75.0,
+554,Pie crust,refrigerated,Baked Goods,,,60.0
+555,Granola,,Shelf Stable Foods,225.0,,
+556,Pork rinds,,Shelf Stable Foods,120.0,,
+558,Nutrition supplement drinks,canned,Beverages,1277.5,,
+559,Hot sauce,,"Condiments, Sauces & Canned Goods",180.0,,
+560,Thai red curry paste,,"Condiments, Sauces & Canned Goods",730.0,,
+561,Yeast,packaged,Baked Goods,730.0,,180.0
+562,Applesauce,homemade,Produce,,21.0,300.0
+563,Pate,meat ,Meat,,7.0,
+564,Pate,poultry,Poultry,,7.0,
+565,Cranberry sauce,canned,"Condiments, Sauces & Canned Goods",730.0,,
+566,Cranberry sauce,homemade,"Condiments, Sauces & Canned Goods",,8.5,
+567,Vegetable juice,shelf-stable,Beverages,540.0,,
+568,Vegetable juice,"commercial, sold refrigerated",Beverages,,30.0,
+570,Marinated vegetables,in oil,Produce,,3.5,
+571,Pizza,frozen,Food Purchased Frozen,,3.5,360.0
+572,Salsa,fresh,Deli & Prepared Foods,,5.5,
+573,Chia seeds,,Shelf Stable Foods,540.0,,
+574,Bread,homemade,Baked Goods,4.0,75.0,
+575,Amaranth,whole grain,"Grains, Beans & Pasta",120.0,,240.0
+576,Amaranth,"flour, meal",Baked Goods,60.0,,120.0
+577,Barley,whole grain,"Grains, Beans & Pasta",180.0,,360.0
+578,Barley,"flour, meal",Baked Goods,90.0,,180.0
+579,Buckwheat,whole grain,"Grains, Beans & Pasta",60.0,,120.0
+580,Buckwheat,"flour, meal",Baked Goods,30.0,,60.0
+581,Farro,whole grain,"Grains, Beans & Pasta",180.0,,360.0
+582,Farro,"flour, meal",Baked Goods,90.0,,180.0
+583,Millet,whole grain,"Grains, Beans & Pasta",60.0,,120.0
+584,Millet,"flour, meal",Baked Goods,30.0,,60.0
+585,Oats,whole grain,"Grains, Beans & Pasta",120.0,,240.0
+586,Oats,"flour, meal",Baked Goods,60.0,,120.0
+587,Rye,whole grain,"Grains, Beans & Pasta",180.0,,360.0
+588,Rye,"flour, meal",Baked Goods,90.0,,180.0
+589,Sorghum,whole grain,"Grains, Beans & Pasta",120.0,,240.0
+590,Sorghum,"flour, meal",Baked Goods,60.0,,120.0
+591,Spelt,whole grain,"Grains, Beans & Pasta",180.0,,360.0
+592,Spelt,"flour, meal",Baked Goods,90.0,,180.0
+593,Teff,whole grain,"Grains, Beans & Pasta",120.0,,240.0
+594,Teff,"flour, meal",Baked Goods,60.0,,120.0
+595,Rabbit,"whole, fresh",Meat,,2.0,270.0
+596,Spaghetti squash,whole,Produce,60.0,10.5,
+597,Spaghetti squash,cut,Produce,,4.5,
+598,Garam masala,,Baked Goods,365.0,,
+600,Cherry tomatoes,,Produce,10.0,5.0,
+601,Coconut cream,canned,Shelf Stable Foods,1277.5,,90.0
+602,Coconut milk,canned,Shelf Stable Foods,1277.5,,90.0
+603,Coleslaw,"homemade, prepared",Deli & Prepared Foods,,4.0,
+604,Pumpkin seeds,"raw, no shell",Shelf Stable Foods,180.0,180.0,
+605,Pumpkin seeds,"raw, in-shell",Shelf Stable Foods,180.0,,
+606,Pumpkin seeds,"roasted, no-shell",Shelf Stable Foods,180.0,,
+607,Pumpkin seeds,"roasted, in-shell",Shelf Stable Foods,180.0,,
+608,Sunflower seeds,"raw, unsalted, no shell",Shelf Stable Foods,360.0,,
+609,Sunflower seeds,"roasted, no shell",Shelf Stable Foods,360.0,,
+611,Parsley,fresh,Produce,,2.5,105.0
+612,Sesame oil,,Shelf Stable Foods,730.0,,
+613,Sesame seeds,,Shelf Stable Foods,1825.0,,
+617,Tuna,packet,Shelf Stable Foods,540.0,,
+618,Tuna,canned,Shelf Stable Foods,1095.0,,
+619,Seafood,canned,Shelf Stable Foods,365.0,,
+621,Bison,whole,Meat,,4.0,225.0
+622,Bison,ground,Meat,,1.5,105.0
+623,Salad dressing,creamy,"Condiments, Sauces & Canned Goods",180.0,,
+624,Salad dressing,"vinaigrette,homemade","Condiments, Sauces & Canned Goods",,17.5,
+625,Salad dressing,vinaigrette,"Condiments, Sauces & Canned Goods",180.0,,
+627,Grits,boxed,Shelf Stable Foods,360.0,,
+628,Cheese Curds,"fresh, unaged",Dairy Products & Eggs,,14.0,120.0
+629,Vegetable soup,homemade,Deli & Prepared Foods,,3.5,90.0
+630,Chorizo,fresh,Meat,,1.5,45.0
+631,Chorizo,"smoked and processed, uncooked",Meat,,7.0,45.0
+632,Chorizo,"smoked and processed, cooked",Meat,365.0,,180.0
+633,Beets,pickled,Shelf Stable Foods,365.0,,
+635,Cinnamon rolls,baked,Baked Goods,2.0,,90.0
+637,Bulgur,,"Grains, Beans & Pasta",270.0,,
+638,Bratwurst,fresh,Meat,,2.5,75.0
+639,Bratwurst,smoked and processed,Meat,,6.0,75.0
+640,Edamame,fresh,Produce,,4.5,
+641,Edamame,frozen,Food Purchased Frozen,,,730.0
+642,Edamame,"salted, dry roasted, out of pod",Shelf Stable Foods,360.0,180.0,
+643,Breadcrumbs,commercial,Shelf Stable Foods,180.0,,
+644,Milk ,shelf-stable,Shelf Stable Foods,270.0,,
+645,Salsa,"homemade, fresh",Deli & Prepared Foods,,6.0,360.0
+646,Salsa,"homemade, canned","Condiments, Sauces & Canned Goods",315.0,,
+647,Tomato Sauce,"homemade, canned","Condiments, Sauces & Canned Goods",315.0,,
+648,Barbecue Sauce,"homemade, canned","Condiments, Sauces & Canned Goods",315.0,,
+649,Ghee,,Dairy Products & Eggs,210.0,547.5,
+650,Corn syrup,,Shelf Stable Foods,1095.0,,
+652,Instant breakfast drinks,bottled,Shelf Stable Foods,180.0,,
+653,Pine nuts,,Shelf Stable Foods,17.5,90.0,270.0
+654,Coconut flour,,Baked Goods,,315.0,315.0
+655,Pecans,chopped,Shelf Stable Foods,,360.0,730.0
+657,Polenta,frozen,Food Purchased Frozen,,,360.0
+658,Cereal or granola bars,,Shelf Stable Foods,270.0,,
+659,Milk ,ultra-pasteurized,Shelf Stable Foods,,60.0,
+660,Coconut water,,Beverages,360.0,,
+661,Celery root,,Produce,,7.0,
+662,Apple cider,fresh,Beverages,2.5,17.5,
+663,Yuzu juice,,Beverages,150.0,315.0,547.5
+664,Yuzu,"fruit, fresh",Beverages,,6.0,
+665,Pastrami,,Meat,,40.0,
+666,Kugel,commercial,Food Purchased Frozen,,,365.0
+667,Kugel,homemade,Deli & Prepared Foods,,3.5,30.0
+668,Avocado Oil,,Shelf Stable Foods,730.0,,
+669,Balsamic vinegar,,"Condiments, Sauces & Canned Goods",1460.0,,
+670,Aioli,homemade,"Condiments, Sauces & Canned Goods",,3.5,
+673,Anchovies,canned,"Condiments, Sauces & Canned Goods",1825.0,,60.0
+674,Radicchio,,Produce,,17.5,
+675,Prosciutto,,Meat,,75.0,30.0
+676,Ham ,"uncured, fresh, cooked",Meat,,3.5,105.0
+677,Ham ,"uncured, fresh, uncooked",Meat,,4.0,180.0
+678,Arugula,,Produce,,5.0,
+679,Mung bean,sprouts,"Grains, Beans & Pasta",,35.0,
+680,Mung bean,"dry, food-grade bags","Grains, Beans & Pasta",365.0,365.0,365.0
+681,Mung bean,"dry, vacuum-sealed","Grains, Beans & Pasta",3285.0,,
+682,Croutons,,Shelf Stable Foods,165.0,165.0,345.0
+683,Bacon,uncured,Meat,,5.5,24.5
+684,Mustard,"dried, ground",Shelf Stable Foods,180.0,,547.5

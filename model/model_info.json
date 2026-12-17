@@ -1,0 +1,30 @@
+{
+  "numeric_features": [
+    "days_stored",
+    "shelf_life_days",
+    "nova_group",
+    "pct_used",
+    "nominal_days_left"
+  ],
+  "categorical_features": [
+    "storage_condition",
+    "fk_category",
+    "nutriscore_grade"
+  ],
+  "shelf_columns": {
+    "pantry": "shelf_pantry_days",
+    "fridge": "shelf_fridge_days",
+    "freezer": "shelf_freezer_days"
+  },
+  "risk_classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "metrics": {
+    "decision_tree_accuracy": 0.885,
+    "knn_accuracy": 0.87,
+    "linear_regression_mae_days": 24.3,
+    "linear_regression_r2": 0.916
+  }
+}
